@@ -3,7 +3,9 @@ Unlocking Societal Trends in Aadhaar Enrollment & Updates
 📌 Project Overview
 
 This project analyzes Aadhaar enrollment, demographic, and biometric datasets to identify societal trends, regional disparities, and system inefficiencies in digital identity systems in India. The goal is to translate raw data into actionable insights to support policy-making, system improvement, and inclusive digital governance.
+
 🛠️ Tools & Technologies
+
 Power BI Desktop – Data visualization and dashboard creation
 Excel – Data cleaning and preprocessing
 DAX – KPI calculation and advanced metrics
@@ -29,9 +31,21 @@ Note: All datasets are anonymized and aggregated for public use.
 📈 Project Pages
 
 Introduction: Problem statement, objectives, and approach.
+
+<img width="2177" height="1225" alt="Screenshot 2026-01-17 113312" src="https://github.com/user-attachments/assets/aa8b8e19-ffe4-4429-98cc-a4589bf50576" />
+
 Overview: National enrollment trends, top states by enrollment, and geographic distribution.
+
+<img width="2300" height="1307" alt="Screenshot 2026-01-17 113822" src="https://github.com/user-attachments/assets/0f2275c2-2e0f-4e7b-850b-66bc54c6549c" />
+
 Analysis: Age-wise demographic coverage, key insights, and enrollment comparison charts.
+
+<img width="2303" height="1312" alt="Screenshot 2026-01-17 113850" src="https://github.com/user-attachments/assets/f4196b15-1289-4fd9-9dba-1d469b3fa62e" />
+
 Usage: Biometric usage, system health KPIs, and state-wise adoption metrics.
+
+<img width="2302" height="1299" alt="Screenshot 2026-01-17 113927" src="https://github.com/user-attachments/assets/555df89d-36d4-4ea9-961d-d471c91379f2" />
+
 
 🔑 Insights
 
