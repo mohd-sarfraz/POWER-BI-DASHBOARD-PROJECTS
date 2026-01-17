@@ -1,2 +1,34 @@
-# POWER-BI-DASHBOARD-PROJECTS
-My Power-BI portfolio projects
+Unlocking Societal Trends in Aadhaar Enrollment & Updates
+
+📌 Project Overview
+This project analyzes Aadhaar enrollment, demographic, and biometric datasets to identify societal trends, regional disparities, and system inefficiencies in digital identity systems in India. The goal is to translate raw data into actionable insights to support policy-making, system improvement, and inclusive digital governance.
+🛠️ Tools & Technologies
+Power BI Desktop – Data visualization and dashboard creation
+Excel – Data cleaning and preprocessing
+DAX – KPI calculation and advanced metrics
+Time-series & Geographic Analysis – Trend and spatial insights
+
+📊 Key Features
+Interactive Dashboard: Multi-page Power BI report including Introduction, Overview, Analysis, and Usage.
+Enrollment Trends: Age-wise, national, and state-level enrollment visualizations.
+Demographic Insights: Coverage analysis and societal inclusion ratios.
+Biometric Usage & System Health: State-wise biometric activity, digital adoption index, and anomaly detection.
+KPI Cards & Graphs: Highlights key metrics like total enrollment, adult & children enrollment, biometric usage per enrollment, and growth rates.
+Predictive Insights: Future enrollment demand trends (based on historical data).
+
+🗂️ Dataset
+The project uses three main datasets (provided in Excel format):
+Aadhaar Enrollment Dataset – Enrollment numbers by age, date, and location
+Demographic Dataset – Population distribution for societal inclusion analysis
+Biometric Dataset – Biometric attempts, usage by age group, and state-level trends
+Note: All datasets are anonymized and aggregated for public use.
+📈 Project Pages
+Introduction: Problem statement, objectives, and approach.
+Overview: National enrollment trends, top states by enrollment, and geographic distribution.
+Analysis: Age-wise demographic coverage, key insights, and enrollment comparison charts.
+Usage: Biometric usage, system health KPIs, and state-wise adoption metrics.
+
+🔑 Insights
+Children (0–5 years) have the highest enrollment, followed by 5–17 years, while adults have lower relative enrollment.
+Certain states show higher biometric activity, highlighting stronger digital adoption.
+Identified regional disparities and anomalies that can inform policy and system improvements.
